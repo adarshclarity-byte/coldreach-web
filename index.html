@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ColdReach · Email outreach, done the quiet way</title>
+<meta name="description" content="Load your list, pick your sending hours, walk away. Your inbox fills with replies, not reminders to follow up.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74',
+            400: '#fb923c', 500: '#f97316', 600: '#ea580c', 700: '#c2410c',
+            800: '#9a3412', 900: '#7c2d12',
+          },
+          ink: {
+            50: '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1',
+            400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155',
+            800: '#1e293b', 900: '#0f172a',
+          }
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        boxShadow: {
+          soft: '0 1px 2px rgba(15,23,42,0.04), 0 2px 8px rgba(15,23,42,0.06)',
+          lift: '0 4px 12px rgba(15,23,42,0.08), 0 10px 30px rgba(15,23,42,0.08)',
+        },
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+  .warm-gradient { background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%); }
+  .hero-orbs { position: relative; overflow: hidden; }
+  .hero-orbs::before {
+    content: ''; position: absolute; top: -8rem; left: -5rem;
+    width: 28rem; height: 28rem; background: rgba(251,146,60,0.18);
+    border-radius: 50%; filter: blur(80px); pointer-events: none;
+  }
+  .hero-orbs::after {
+    content: ''; position: absolute; bottom: -5rem; right: -3rem;
+    width: 22rem; height: 22rem; background: rgba(252,211,77,0.22);
+    border-radius: 50%; filter: blur(80px); pointer-events: none;
+  }
+  .brand-gradient-text {
+    background: linear-gradient(135deg, #ea580c 0%, #c2410c 100%);
+    -webkit-background-clip: text; background-clip: text; -webkit-text-fill-color: transparent;
+  }
+  .mock-shadow { box-shadow: 0 25px 50px -12px rgba(15,23,42,0.18), 0 0 0 1px rgba(15,23,42,0.05); }
+  .fade-up { animation: fadeUp 0.7s ease-out both; }
+  @keyframes fadeUp { from { opacity: 0; transform: translateY(16px); } to { opacity: 1; transform: translateY(0); } }
+  .live-dot { animation: pulse 2s infinite; }
+  @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.4; } }
+</style>
+</head>
+<body class="bg-white text-ink-900">
+
+<!--
+  App URL: https://coldreach.in (update if hosted elsewhere).
+-->
+
+<!-- Top nav -->
+<nav class="sticky top-0 z-40 bg-white/85 backdrop-blur-sm border-b border-ink-100">
+  <div class="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="logo.png" alt="ColdReach" class="w-10 h-10 object-contain">
+      <div class="leading-tight">
+        <div class="font-bold text-ink-900">ColdReach</div>
+        <div class="text-[10px] uppercase tracking-widest text-ink-500 font-semibold">Reach smarter</div>
+      </div>
+    </a>
+    <div class="flex items-center gap-3">
+      <a href="privacy.html" class="hidden sm:inline text-sm text-ink-500 hover:text-ink-900 font-medium">Privacy</a>
+      <a data-app-link="https://coldreach.in" href="https://coldreach.in"
+         class="inline-flex items-center gap-1.5 px-4 py-2 bg-brand-600 text-white text-sm font-semibold rounded-lg hover:bg-brand-700 shadow-soft transition">
+        Open the app
+        <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- Hero -->
+<section class="hero-orbs warm-gradient">
+  <div class="relative z-10 max-w-6xl mx-auto px-6 pt-20 pb-24 md:pt-28 md:pb-32">
+    <div class="max-w-3xl fade-up">
+      <div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-white/70 backdrop-blur border border-brand-200 text-brand-800 text-xs font-semibold mb-6">
+        <span class="w-1.5 h-1.5 rounded-full bg-brand-500 live-dot"></span>
+        For teams that actually send email
+      </div>
+      <h1 class="text-5xl md:text-6xl font-extrabold tracking-tight leading-[1.05] mb-6 text-ink-900">
+        You wrote the email.<br>
+        <span class="brand-gradient-text">We do the chasing.</span>
+      </h1>
+      <p class="text-xl text-ink-600 leading-relaxed max-w-2xl mb-8">
+        Load your list, pick your sending hours, walk away. Your inbox fills with replies, not reminders to follow up. Each teammate connects their own Gmail or Outlook. Each one sees only their own numbers.
+      </p>
+      <div class="flex flex-wrap items-center gap-3">
+        <a data-app-link="https://coldreach.in" href="https://coldreach.in"
+           class="inline-flex items-center gap-2 px-6 py-3 bg-brand-600 text-white font-semibold rounded-xl hover:bg-brand-700 transition shadow-lift">
+          Open the app
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+        </a>
+        <a href="#how" class="inline-flex items-center gap-2 px-6 py-3 bg-white border border-ink-200 text-ink-800 font-semibold rounded-xl hover:border-ink-400 transition">
+          How it works
+        </a>
+      </div>
+      <div class="mt-10 flex flex-wrap items-center gap-x-6 gap-y-3 text-sm text-ink-500">
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-brand-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Gmail &amp; Microsoft 365
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-brand-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Per-user isolation
+        </div>
+        <div class="flex items-center gap-2">
+          <svg class="w-4 h-4 text-brand-600" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd"/></svg>
+          Opens, clicks, replies
+        </div>
+      </div>
+    </div>
+
+    <!-- Product preview mockup -->
+    <div class="mt-16 relative fade-up">
+      <div class="bg-white rounded-2xl mock-shadow overflow-hidden">
+        <div class="bg-ink-50 border-b border-ink-100 px-4 py-2.5 flex items-center gap-2">
+          <div class="flex gap-1.5">
+            <span class="w-3 h-3 rounded-full bg-red-400"></span>
+            <span class="w-3 h-3 rounded-full bg-amber-400"></span>
+            <span class="w-3 h-3 rounded-full bg-emerald-400"></span>
+          </div>
+          <div class="ml-4 bg-white border border-ink-200 rounded-md px-3 py-1 text-xs text-ink-500 flex-1 max-w-md flex items-center gap-2">
+            <svg class="w-3 h-3 text-ink-400" fill="currentColor" viewBox="0 0 20 20"><path fill-rule="evenodd" d="M5 9V7a5 5 0 0110 0v2a2 2 0 012 2v5a2 2 0 01-2 2H5a2 2 0 01-2-2v-5a2 2 0 012-2zm8-2v2H7V7a3 3 0 016 0z" clip-rule="evenodd"/></svg>
+            coldreach.in/dashboard
+          </div>
+        </div>
+        <div class="p-6 md:p-8 bg-white">
+          <div class="flex items-start justify-between mb-6">
+            <div>
+              <div class="text-[10px] text-ink-400 uppercase tracking-widest font-bold">Today, Tuesday</div>
+              <div class="text-2xl font-bold text-ink-900 mt-1">Hiring · Engineering candidates · Week 3</div>
+            </div>
+            <div class="flex items-center gap-2 text-xs text-ink-500">
+              <span class="w-2 h-2 rounded-full bg-emerald-500 live-dot"></span>
+              Running
+            </div>
+          </div>
+          <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mb-6">
+            <div class="bg-brand-50 border border-brand-100 rounded-lg p-4">
+              <div class="text-[10px] text-brand-700 font-bold uppercase tracking-wider">Sent today</div>
+              <div class="text-2xl font-bold text-ink-900 mt-1">128</div>
+              <div class="text-xs text-ink-500 mt-1">from 3 mailboxes</div>
+            </div>
+            <div class="bg-ink-50 rounded-lg p-4">
+              <div class="text-[10px] text-ink-500 font-bold uppercase tracking-wider">Opened</div>
+              <div class="text-2xl font-bold text-ink-900 mt-1">54</div>
+              <div class="text-xs text-emerald-600 mt-1">42% open rate</div>
+            </div>
+            <div class="bg-ink-50 rounded-lg p-4">
+              <div class="text-[10px] text-ink-500 font-bold uppercase tracking-wider">Replied</div>
+              <div class="text-2xl font-bold text-ink-900 mt-1">12</div>
+              <div class="text-xs text-emerald-600 mt-1">9.4% reply rate</div>
+            </div>
+            <div class="bg-ink-50 rounded-lg p-4">
+              <div class="text-[10px] text-ink-500 font-bold uppercase tracking-wider">Scheduled</div>
+              <div class="text-2xl font-bold text-ink-900 mt-1">42</div>
+              <div class="text-xs text-ink-500 mt-1">next: 9:00 AM</div>
+            </div>
+          </div>
+          <div class="space-y-2">
+            <div class="flex items-center gap-3 p-3 bg-white border border-ink-100 rounded-lg hover:border-ink-200 transition">
+              <div class="w-8 h-8 rounded-full bg-brand-100 text-brand-700 flex items-center justify-center text-xs font-bold">PK</div>
+              <div class="flex-1 min-w-0">
+                <div class="font-semibold text-sm text-ink-900 truncate">Priya Kumar <span class="text-ink-400 font-normal">· priya.k@northwave.io</span></div>
+                <div class="text-xs text-ink-500 truncate">Step 2 · opened 3 minutes ago</div>
+              </div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-emerald-50 text-emerald-700 border border-emerald-200 uppercase tracking-wider">Open</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 bg-white border border-ink-100 rounded-lg hover:border-ink-200 transition">
+              <div class="w-8 h-8 rounded-full bg-amber-100 text-amber-700 flex items-center justify-center text-xs font-bold">TH</div>
+              <div class="flex-1 min-w-0">
+                <div class="font-semibold text-sm text-ink-900 truncate">Tom Hartley <span class="text-ink-400 font-normal">· tom@acmecorp.com</span></div>
+                <div class="text-xs text-ink-500 truncate">“Sure, let's grab 15 minutes next Tuesday…”</div>
+              </div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-brand-50 text-brand-700 border border-brand-200 uppercase tracking-wider">Reply</span>
+            </div>
+            <div class="flex items-center gap-3 p-3 bg-white border border-ink-100 rounded-lg hover:border-ink-200 transition">
+              <div class="w-8 h-8 rounded-full bg-ink-100 text-ink-600 flex items-center justify-center text-xs font-bold">LO</div>
+              <div class="flex-1 min-w-0">
+                <div class="font-semibold text-sm text-ink-900 truncate">Lena Osei <span class="text-ink-400 font-normal">· lena@hyperloop.co</span></div>
+                <div class="text-xs text-ink-500 truncate">Step 1 sent · via priya@your-domain.com</div>
+              </div>
+              <span class="text-[10px] font-bold px-2 py-0.5 rounded bg-ink-50 text-ink-600 border border-ink-200 uppercase tracking-wider">Sent</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Features -->
+<section class="py-24 bg-white">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-16">
+      <div class="text-xs font-bold text-brand-700 uppercase tracking-widest mb-3">Why teams pick this</div>
+      <h2 class="text-4xl font-extrabold text-ink-900 tracking-tight leading-tight">Outreach that respects your inbox, and your team's data.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-5">
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Everyone sends from their own mailbox</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">Connect Gmail or Outlook with one click. Messages go out as you, not from a shared sender. Your deliverability, your reputation.</p>
+      </div>
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Strict per-user isolation</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">Nobody can see anyone else's contacts, replies or numbers. Every list, every event, scoped to one person on the server side.</p>
+      </div>
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 10V3L4 14h7v7l9-11h-7z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Follow-ups that stop on reply</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">A first touch plus however many follow-ups you want. The moment someone replies, they stop getting more. The way it should work.</p>
+      </div>
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Schedule for later</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">Queue a batch for Tuesday 9 AM. Respect your working hours, your daily cap, your weekends. It waits, then sends on its own.</p>
+      </div>
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Numbers you can trust</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">Opens, clicks, replies, bounces, unsubscribes per sequence. Bot opens and prefetch pings are filtered out so your rates mean something.</p>
+      </div>
+
+      <div class="bg-white border border-ink-100 rounded-2xl p-7 shadow-soft hover:shadow-lift transition">
+        <div class="w-11 h-11 rounded-xl bg-brand-50 text-brand-700 flex items-center justify-center mb-5">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 17h5l-1.405-1.405A2.032 2.032 0 0118 14.158V11a6.002 6.002 0 00-4-5.659V5a2 2 0 10-4 0v.341C7.67 6.165 6 8.388 6 11v3.159c0 .538-.214 1.055-.595 1.436L4 17h5m6 0v1a3 3 0 11-6 0v-1m6 0H9"/></svg>
+        </div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">One-click unsubscribe, done right</h3>
+        <p class="text-sm text-ink-500 leading-relaxed">List-Unsubscribe header on every email. Recipients opt out with one tap and your sequences honor it instantly, everywhere.</p>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- How it works -->
+<section id="how" class="py-24 bg-ink-50">
+  <div class="max-w-6xl mx-auto px-6">
+    <div class="max-w-2xl mb-16">
+      <div class="text-xs font-bold text-brand-700 uppercase tracking-widest mb-3">How it works</div>
+      <h2 class="text-4xl font-extrabold text-ink-900 tracking-tight leading-tight">From "I just signed in" to a live sequence, in under 20 minutes.</h2>
+    </div>
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <div>
+        <div class="w-11 h-11 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-lg mb-5 shadow-soft">1</div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Connect your mailbox</h3>
+        <p class="text-ink-500 leading-relaxed text-sm">Add Gmail, Outlook or both. One OAuth click, no SMTP forms, no app passwords. Done in under a minute.</p>
+      </div>
+      <div>
+        <div class="w-11 h-11 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-lg mb-5 shadow-soft">2</div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Build a sequence</h3>
+        <p class="text-ink-500 leading-relaxed text-sm">A first email and however many follow-ups make sense. Merge in <code class="text-xs px-1 py-0.5 rounded bg-brand-50 text-brand-700 font-mono">{{first_name}}</code> and anything else you upload.</p>
+      </div>
+      <div>
+        <div class="w-11 h-11 rounded-full bg-brand-600 text-white flex items-center justify-center font-bold text-lg mb-5 shadow-soft">3</div>
+        <h3 class="font-bold text-lg text-ink-900 mb-2">Send and walk away</h3>
+        <p class="text-ink-500 leading-relaxed text-sm">Hit Send, or schedule for later. Opens, clicks and replies land on your dashboard. Nobody else can see them.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Trust -->
+<section class="py-20 bg-gradient-to-br from-brand-700 to-brand-900 text-white hero-orbs">
+  <div class="relative z-10 max-w-6xl mx-auto px-6">
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+      <div>
+        <div class="text-xs font-bold text-brand-200 uppercase tracking-widest mb-3">Built with your data in mind</div>
+        <h2 class="text-4xl font-extrabold tracking-tight mb-5 leading-tight">We can't read your mail. Your teammates can't see your data.</h2>
+        <p class="text-brand-100 leading-relaxed">OAuth tokens live on your own server, scoped to you. Every list, every sequence, every event is tied to exactly one user. Admins manage accounts; they can't read your contacts or replies through the app.</p>
+      </div>
+      <div class="space-y-4">
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-8 h-8 rounded-lg bg-white/15 flex items-center justify-center">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            </div>
+            <div class="font-semibold">Per-user isolation</div>
+          </div>
+          <div class="text-sm text-brand-100 pl-11">Every API endpoint scopes queries to the signed-in user. Enforced on the server, not just in the UI.</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-8 h-8 rounded-lg bg-white/15 flex items-center justify-center">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z"/></svg>
+            </div>
+            <div class="font-semibold">OAuth, never your password</div>
+          </div>
+          <div class="text-sm text-brand-100 pl-11">Gmail and Microsoft Graph via standard OAuth2. Revoke access any time from your Google or Microsoft account.</div>
+        </div>
+        <div class="bg-white/10 backdrop-blur border border-white/15 rounded-xl p-5">
+          <div class="flex items-center gap-3 mb-2">
+            <div class="w-8 h-8 rounded-lg bg-white/15 flex items-center justify-center">
+              <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1m-6 0h6"/></svg>
+            </div>
+            <div class="font-semibold">Self-hosted. Your data stays yours.</div>
+          </div>
+          <div class="text-sm text-brand-100 pl-11">The app runs on your infrastructure. The database is yours. No vendor sees your outreach.</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="py-24 warm-gradient hero-orbs">
+  <div class="relative z-10 max-w-3xl mx-auto px-6 text-center">
+    <h2 class="text-5xl font-extrabold text-ink-900 tracking-tight mb-5 leading-tight">Stop babysitting the inbox.</h2>
+    <p class="text-xl text-ink-600 mb-8 max-w-xl mx-auto">Sign in, connect your mailbox, send. The follow-ups take care of themselves.</p>
+    <a data-app-link="https://coldreach.in" href="https://coldreach.in"
+       class="inline-flex items-center gap-2 px-8 py-4 bg-brand-600 text-white text-lg font-semibold rounded-xl hover:bg-brand-700 transition shadow-lift">
+      Open the app
+      <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 8l4 4m0 0l-4 4m4-4H3"/></svg>
+    </a>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="border-t border-ink-100 py-10 bg-white">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-3 text-sm">
+      <img src="logo.png" alt="ColdReach" class="w-7 h-7 object-contain">
+      <div class="leading-tight">
+        <div class="font-semibold text-ink-700">ColdReach</div>
+        <div class="text-[10px] uppercase tracking-widest text-ink-400 font-semibold">Reach smarter</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-6 text-sm">
+      <a href="privacy.html" class="text-ink-500 hover:text-ink-900 font-medium">Privacy</a>
+      <a href="terms.html" class="text-ink-500 hover:text-ink-900 font-medium">Terms</a>
+      <span class="text-ink-400">© <script>document.write(new Date().getFullYear())</script> Adarsh Prajapati</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>

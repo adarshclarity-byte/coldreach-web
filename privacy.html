@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · ColdReach</title>
+<meta name="description" content="Privacy policy for ColdReach. What data we access, what we store, and how to revoke access.">
+<link rel="icon" type="image/x-icon" href="favicon.ico">
+<link rel="apple-touch-icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+  tailwind.config = {
+    theme: {
+      extend: {
+        colors: {
+          brand: {
+            50: '#fff7ed', 100: '#ffedd5', 200: '#fed7aa', 300: '#fdba74',
+            400: '#fb923c', 500: '#f97316', 600: '#ea580c', 700: '#c2410c',
+            800: '#9a3412', 900: '#7c2d12',
+          },
+          ink: {
+            50: '#f8fafc', 100: '#f1f5f9', 200: '#e2e8f0', 300: '#cbd5e1',
+            400: '#94a3b8', 500: '#64748b', 600: '#475569', 700: '#334155',
+            800: '#1e293b', 900: '#0f172a',
+          }
+        },
+        fontFamily: { sans: ['Inter', 'ui-sans-serif', 'system-ui', 'sans-serif'] },
+        boxShadow: { soft: '0 1px 2px rgba(15,23,42,0.04), 0 2px 8px rgba(15,23,42,0.06)' },
+      }
+    }
+  }
+</script>
+<style>
+  body { font-family: 'Inter', sans-serif; -webkit-font-smoothing: antialiased; }
+  .warm-gradient { background: linear-gradient(135deg, #fff7ed 0%, #fef3c7 100%); }
+  .prose-ink h2 { color: #0f172a; font-weight: 700; font-size: 1.5rem; margin-top: 2.5rem; margin-bottom: 1rem; letter-spacing: -0.02em; }
+  .prose-ink h3 { color: #0f172a; font-weight: 600; font-size: 1.125rem; margin-top: 2rem; margin-bottom: 0.75rem; }
+  .prose-ink p { color: #334155; line-height: 1.75; margin-bottom: 1rem; }
+  .prose-ink ul { color: #334155; line-height: 1.75; margin-bottom: 1rem; padding-left: 1.25rem; }
+  .prose-ink ul li { margin-bottom: 0.5rem; list-style-type: disc; }
+  .prose-ink a { color: #c2410c; text-decoration: underline; }
+  .prose-ink a:hover { color: #9a3412; }
+  .prose-ink strong { color: #0f172a; font-weight: 600; }
+  .prose-ink code { background: #fff7ed; color: #c2410c; padding: 0.1rem 0.35rem; border-radius: 0.25rem; font-size: 0.875em; }
+</style>
+</head>
+<body class="bg-white text-ink-900">
+
+<nav class="sticky top-0 z-40 bg-white/85 backdrop-blur-sm border-b border-ink-100">
+  <div class="max-w-6xl mx-auto px-6 py-3.5 flex items-center justify-between">
+    <a href="index.html" class="flex items-center gap-3">
+      <img src="logo.png" alt="ColdReach" class="w-10 h-10 object-contain">
+      <div class="leading-tight">
+        <div class="font-bold text-ink-900">ColdReach</div>
+        <div class="text-[10px] uppercase tracking-widest text-ink-500 font-semibold">Reach smarter</div>
+      </div>
+    </a>
+    <div class="flex items-center gap-3">
+      <a href="index.html" class="text-sm text-ink-500 hover:text-ink-900 font-medium">Home</a>
+      <a data-app-link="https://coldreach.in" href="https://coldreach.in"
+         class="inline-flex items-center gap-1.5 px-4 py-2 bg-brand-600 text-white text-sm font-semibold rounded-lg hover:bg-brand-700 shadow-soft transition">
+        Open the app
+      </a>
+    </div>
+  </div>
+</nav>
+
+<!-- hero strip -->
+<section class="warm-gradient border-b border-brand-100">
+  <div class="max-w-3xl mx-auto px-6 py-16">
+    <a href="index.html" class="inline-flex items-center gap-1.5 text-sm text-ink-600 hover:text-ink-900 font-medium mb-5">
+      <svg class="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M10 19l-7-7m0 0l7-7m-7 7h18"/></svg>
+      Back to home
+    </a>
+    <h1 class="text-4xl md:text-5xl font-extrabold text-ink-900 tracking-tight mb-3 leading-tight">Privacy Policy</h1>
+    <p class="text-ink-600">Last updated: 8 December 2026</p>
+  </div>
+</section>
+
+<main class="max-w-3xl mx-auto px-6 py-16">
+  <div class="prose-ink">
+    <p>ColdReach is an internal email outreach tool. This policy describes exactly what information the tool handles, how it is used, and how to revoke access. We wrote it in plain language, not legalese.</p>
+
+    <h2>Who this applies to</h2>
+    <p>This policy covers anyone who signs into ColdReach and connects a Gmail or Microsoft 365 mailbox to it. The tool is operated by the person or team who deployed the backend you are signing into. "We" and "us" in this document refer to that operator.</p>
+
+    <h2>What data we access</h2>
+    <p>When you connect a Gmail or Outlook mailbox, the tool asks Google or Microsoft for OAuth permission to:</p>
+    <ul>
+      <li>Read your name and email address so the tool knows which mailbox you connected.</li>
+      <li>Send email as you, so the tool can send the sequences you create.</li>
+      <li>Read email metadata from the mailbox you connected, so the tool can detect replies, bounces and unsubscribes for sequences you created.</li>
+    </ul>
+    <p>You see each of these permissions on Google's or Microsoft's consent screen and have to approve them before the tool stores any token. If you decline, nothing is stored.</p>
+
+    <h2>What we store</h2>
+    <ul>
+      <li>An OAuth refresh token for each mailbox you connect, stored on the server that runs ColdReach. This is what lets the tool continue to send on your behalf after you close the browser.</li>
+      <li>The sequences, contacts, lists and messages you create in the tool.</li>
+      <li>Engagement events for emails you send: opens, clicks, replies, bounces, unsubscribes.</li>
+      <li>Your name, email address and a one-way hash of your password for signing in.</li>
+    </ul>
+    <p>Everything is stored on the server the tool is deployed on. Nothing is sent to any third-party service except Google's and Microsoft's APIs for the sending and reading described above.</p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not read your mailbox for anything beyond detecting replies, bounces and unsubscribes for sequences you created in the tool.</li>
+      <li>We do not sell, rent, trade or share any of your data with third parties.</li>
+      <li>We do not use your data to train AI models.</li>
+      <li>We do not use your data for advertising.</li>
+      <li>We do not share your data with other users of the tool (see <strong>Per-user isolation</strong> below).</li>
+    </ul>
+
+    <h2>Per-user isolation</h2>
+    <p>Each user of ColdReach sees only their own mailboxes, contacts, lists, sequences, messages and analytics. One teammate cannot access another teammate's data through the tool. The admin can create, disable, reset or delete user accounts, but the admin cannot read any other user's contacts, replies, sent mail or engagement events through the tool.</p>
+
+    <h2>Compliance with Google API Services User Data Policy</h2>
+    <p>ColdReach's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use data received from Google APIs for serving advertising, we do not transfer this data except as necessary to provide or improve user-facing features, and we do not read it except with your explicit action or as needed to deliver the features you have asked for.</p>
+
+    <h2>Compliance with Microsoft Graph requirements</h2>
+    <p>ColdReach's use of Microsoft Graph APIs follows Microsoft's platform terms. Mail scope data (<code>Mail.Send</code>, <code>Mail.ReadWrite</code>) is used only for sending messages you compose and for detecting replies and bounces for your own sequences.</p>
+
+    <h2>How to revoke access</h2>
+    <p>You can disconnect a mailbox any time from the <strong>Mailboxes</strong> page inside ColdReach. Removing a mailbox deletes the stored refresh token.</p>
+    <p>You can also revoke access directly at the provider:</p>
+    <ul>
+      <li><strong>Gmail</strong>: visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>, find ColdReach, click Remove Access.</li>
+      <li><strong>Microsoft 365</strong>: visit <a href="https://myaccount.microsoft.com/" target="_blank" rel="noopener">myaccount.microsoft.com</a>, open Settings &amp; Privacy, find Apps with access.</li>
+    </ul>
+    <p>Either action invalidates the stored refresh token immediately. The tool will no longer be able to send on your behalf or read replies for that mailbox.</p>
+
+    <h2>Deleting your account</h2>
+    <p>Ask the admin of your ColdReach install to delete your account. When an account is deleted, the tool removes: your user record, every mailbox you connected (and its refresh token), every contact, list, sequence, enrollment, message, event and scheduled batch tied to your account, plus any attachment files on disk. The deletion is immediate and cannot be undone.</p>
+
+    <h2>Data retention</h2>
+    <p>Your data is retained as long as your account exists on the ColdReach install you use. When your account is deleted, your data is deleted along with it, in the same operation.</p>
+
+    <h2>Security</h2>
+    <p>Passwords are stored as one-way salted hashes. Sessions use secure signed cookies served over HTTPS. OAuth refresh tokens are stored encrypted on the server, scoped per mailbox. All API access is authenticated and scoped per user on the server side.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, the "Last updated" date above will change. Material changes to how we handle your data will also be communicated through the app.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy or how your data is handled: contact the admin of your ColdReach install.</p>
+  </div>
+</main>
+
+<footer class="border-t border-ink-100 py-10 bg-white">
+  <div class="max-w-6xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-4">
+    <div class="flex items-center gap-3 text-sm">
+      <img src="logo.png" alt="ColdReach" class="w-7 h-7 object-contain">
+      <div class="leading-tight">
+        <div class="font-semibold text-ink-700">ColdReach</div>
+        <div class="text-[10px] uppercase tracking-widest text-ink-400 font-semibold">Reach smarter</div>
+      </div>
+    </div>
+    <div class="flex items-center gap-6 text-sm">
+      <a href="index.html" class="text-ink-500 hover:text-ink-900 font-medium">Home</a>
+      <a href="privacy.html" class="text-ink-500 hover:text-ink-900 font-medium">Privacy</a>
+      <a href="terms.html" class="text-ink-500 hover:text-ink-900 font-medium">Terms</a>
+      <span class="text-ink-400">© <script>document.write(new Date().getFullYear())</script> Adarsh Prajapati</span>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
