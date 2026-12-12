@@ -18,4 +18,4 @@ That's it. Three static pages, no build step, no dependencies.
 
 ---
 
-Built by Adarsh Prajapati.
+© ColdReach. All rights reserved.

@@ -82,70 +82,74 @@
 
 <main class="max-w-3xl mx-auto px-6 py-16">
   <div class="prose-ink">
-    <p>ColdReach is an internal email outreach tool. This policy describes exactly what information the tool handles, how it is used, and how to revoke access. We wrote it in plain language, not legalese.</p>
+    <p>This policy explains what data ColdReach handles when you sign in and connect your Gmail or Microsoft 365 mailbox. We keep it short and in plain language.</p>
 
     <h2>Who this applies to</h2>
-    <p>This policy covers anyone who signs into ColdReach and connects a Gmail or Microsoft 365 mailbox to it. The tool is operated by the person or team who deployed the backend you are signing into. "We" and "us" in this document refer to that operator.</p>
+    <p>Anyone who signs into ColdReach and connects a mailbox. Your account is created by the admin of the install you sign into.</p>
 
-    <h2>What data we access</h2>
-    <p>When you connect a Gmail or Outlook mailbox, the tool asks Google or Microsoft for OAuth permission to:</p>
+    <h2>What we collect</h2>
     <ul>
-      <li>Read your name and email address so the tool knows which mailbox you connected.</li>
-      <li>Send email as you, so the tool can send the sequences you create.</li>
-      <li>Read email metadata from the mailbox you connected, so the tool can detect replies, bounces and unsubscribes for sequences you created.</li>
-    </ul>
-    <p>You see each of these permissions on Google's or Microsoft's consent screen and have to approve them before the tool stores any token. If you decline, nothing is stored.</p>
-
-    <h2>What we store</h2>
-    <ul>
-      <li>An OAuth refresh token for each mailbox you connect, stored on the server that runs ColdReach. This is what lets the tool continue to send on your behalf after you close the browser.</li>
-      <li>The sequences, contacts, lists and messages you create in the tool.</li>
-      <li>Engagement events for emails you send: opens, clicks, replies, bounces, unsubscribes.</li>
-      <li>Your name, email address and a one-way hash of your password for signing in.</li>
-    </ul>
-    <p>Everything is stored on the server the tool is deployed on. Nothing is sent to any third-party service except Google's and Microsoft's APIs for the sending and reading described above.</p>
-
-    <h2>What we do not do</h2>
-    <ul>
-      <li>We do not read your mailbox for anything beyond detecting replies, bounces and unsubscribes for sequences you created in the tool.</li>
-      <li>We do not sell, rent, trade or share any of your data with third parties.</li>
-      <li>We do not use your data to train AI models.</li>
-      <li>We do not use your data for advertising.</li>
-      <li>We do not share your data with other users of the tool (see <strong>Per-user isolation</strong> below).</li>
+      <li>Your name and email address (to identify you).</li>
+      <li>A secure hash of your password (never the password itself).</li>
+      <li>Permission to send email from the mailbox you connect, so sequences can go out as you.</li>
+      <li>The contacts, sequences and messages you create inside the tool.</li>
+      <li>Engagement signals for the emails you send: opens, clicks, replies, unsubscribes.</li>
     </ul>
 
-    <h2>Per-user isolation</h2>
-    <p>Each user of ColdReach sees only their own mailboxes, contacts, lists, sequences, messages and analytics. One teammate cannot access another teammate's data through the tool. The admin can create, disable, reset or delete user accounts, but the admin cannot read any other user's contacts, replies, sent mail or engagement events through the tool.</p>
+    <h2>How we use it</h2>
+    <p>Only to run the features you asked for: send sequences, track replies, and show you results. Nothing else.</p>
 
-    <h2>Compliance with Google API Services User Data Policy</h2>
-    <p>ColdReach's use and transfer of information received from Google APIs will adhere to the <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">Google API Services User Data Policy</a>, including the Limited Use requirements. We do not use data received from Google APIs for serving advertising, we do not transfer this data except as necessary to provide or improve user-facing features, and we do not read it except with your explicit action or as needed to deliver the features you have asked for.</p>
+    <h2>What we don't do</h2>
+    <ul>
+      <li>We don't sell, rent or share your data with anyone.</li>
+      <li>We don't read your mailbox beyond what the sequence engine needs.</li>
+      <li>We don't use your data for advertising or to train AI models.</li>
+      <li>We don't share your data with other users on the same install.</li>
+    </ul>
 
-    <h2>Compliance with Microsoft Graph requirements</h2>
-    <p>ColdReach's use of Microsoft Graph APIs follows Microsoft's platform terms. Mail scope data (<code>Mail.Send</code>, <code>Mail.ReadWrite</code>) is used only for sending messages you compose and for detecting replies and bounces for your own sequences.</p>
+    <h2>Your rights (DPDP Act, 2023)</h2>
+    <p>Under India's Digital Personal Data Protection Act, 2023, you can:</p>
+    <ul>
+      <li>Ask what personal data we hold about you.</li>
+      <li>Ask us to correct any wrong detail.</li>
+      <li>Ask us to delete your account and all data tied to it.</li>
+      <li>Withdraw consent at any time by disconnecting your mailbox and deleting your account.</li>
+      <li>Nominate another person to act for you if you cannot.</li>
+      <li>Raise a complaint through our Grievance Officer below.</li>
+    </ul>
+    <p>To use any of these rights, email us at <a href="mailto:adarsh.clarity@gmail.com">adarsh.clarity@gmail.com</a>. We respond within 7 working days.</p>
+
+    <h2>Google and Microsoft compliance</h2>
+    <p>We follow Google's <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">API Services User Data Policy</a>, including the Limited Use requirements, and Microsoft's Graph platform terms. Access is strictly for the features you ask for.</p>
 
     <h2>How to revoke access</h2>
-    <p>You can disconnect a mailbox any time from the <strong>Mailboxes</strong> page inside ColdReach. Removing a mailbox deletes the stored refresh token.</p>
-    <p>You can also revoke access directly at the provider:</p>
     <ul>
-      <li><strong>Gmail</strong>: visit <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a>, find ColdReach, click Remove Access.</li>
-      <li><strong>Microsoft 365</strong>: visit <a href="https://myaccount.microsoft.com/" target="_blank" rel="noopener">myaccount.microsoft.com</a>, open Settings &amp; Privacy, find Apps with access.</li>
+      <li>Inside ColdReach: <strong>Mailboxes</strong> page, click Remove.</li>
+      <li>Gmail: <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">myaccount.google.com/permissions</a> &rarr; find ColdReach &rarr; Remove.</li>
+      <li>Microsoft 365: <a href="https://myaccount.microsoft.com/" target="_blank" rel="noopener">myaccount.microsoft.com</a> &rarr; Apps with access.</li>
     </ul>
-    <p>Either action invalidates the stored refresh token immediately. The tool will no longer be able to send on your behalf or read replies for that mailbox.</p>
-
-    <h2>Deleting your account</h2>
-    <p>Ask the admin of your ColdReach install to delete your account. When an account is deleted, the tool removes: your user record, every mailbox you connected (and its refresh token), every contact, list, sequence, enrollment, message, event and scheduled batch tied to your account, plus any attachment files on disk. The deletion is immediate and cannot be undone.</p>
-
-    <h2>Data retention</h2>
-    <p>Your data is retained as long as your account exists on the ColdReach install you use. When your account is deleted, your data is deleted along with it, in the same operation.</p>
 
     <h2>Security</h2>
-    <p>Passwords are stored as one-way salted hashes. Sessions use secure signed cookies served over HTTPS. OAuth refresh tokens are stored encrypted on the server, scoped per mailbox. All API access is authenticated and scoped per user on the server side.</p>
+    <p>Data is kept on the server your install runs on. Passwords are stored as one-way hashes. Sessions use signed cookies over HTTPS. Mailbox tokens are encrypted on disk.</p>
 
-    <h2>Changes to this policy</h2>
-    <p>If this policy changes, the "Last updated" date above will change. Material changes to how we handle your data will also be communicated through the app.</p>
+    <h2>Data retention</h2>
+    <p>We keep your data only while your account exists. Delete the account and everything tied to it is removed in the same step.</p>
+
+    <h2>Children</h2>
+    <p>ColdReach is for business use only and is not offered to anyone under 18.</p>
+
+    <h2>Grievance Officer</h2>
+    <p>If you have a complaint about how your personal data is handled:<br>
+      Email: <a href="mailto:adarsh.clarity@gmail.com">adarsh.clarity@gmail.com</a><br>
+      We acknowledge every complaint within 48 hours and resolve within 30 days, as required by the DPDP Act, 2023.</p>
+
+    <h2>Changes</h2>
+    <p>If this policy changes, the "Last updated" date above changes too, and we tell users inside the app.</p>
 
     <h2>Contact</h2>
-    <p>Questions about this policy or how your data is handled: contact the admin of your ColdReach install.</p>
+    <p>Email: <a href="mailto:adarsh.clarity@gmail.com">adarsh.clarity@gmail.com</a></p>
+
+    <p class="text-xs text-ink-400 mt-10 pt-6 border-t border-ink-100">Governed by the laws of India. © ColdReach. All rights reserved.</p>
   </div>
 </main>
 
@@ -162,7 +166,7 @@
       <a href="index.html" class="text-ink-500 hover:text-ink-900 font-medium">Home</a>
       <a href="privacy.html" class="text-ink-500 hover:text-ink-900 font-medium">Privacy</a>
       <a href="terms.html" class="text-ink-500 hover:text-ink-900 font-medium">Terms</a>
-      <span class="text-ink-400">© <script>document.write(new Date().getFullYear())</script> Adarsh Prajapati</span>
+      <span class="text-ink-400">© <script>document.write(new Date().getFullYear())</script> ColdReach · All rights reserved</span>
     </div>
   </div>
 </footer>
